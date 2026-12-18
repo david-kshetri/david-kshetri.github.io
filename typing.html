@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Code Typer — David Kshetri</title>
+    <meta
+      name="description"
+      content="A small typing test built around real code, by David Kshetri."
+    />
+    <meta name="theme-color" content="#FAF7F0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400&family=Inter:wght@400..600&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/site.css" />
+    <link rel="stylesheet" href="/src/projects.css" />
+  </head>
+  <body class="project-page project-page--typing">
+    <header class="project-top">
+      <a class="back-link" href="index.html">&larr; Back to the portfolio</a>
+      <span class="project-mark">David Kshetri</span>
+    </header>
+
+    <main class="project-main">
+      <p class="project-kicker">Typing test</p>
+      <h1 class="page-title">Developer Typing Test</h1>
+      <p class="project-lede">
+        Type the snippet exactly. Speed, accuracy and a rank appear as you go.
+      </p>
+
+      <div class="term" data-typing>
+        <div class="term__bar">
+          <span class="term__lights" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="term__path">~/dev/typing &mdash; zsh</span>
+        </div>
+
+        <div class="term__body">
+          <pre class="term__code" data-typing-code aria-label="Snippet to type"></pre>
+
+          <label class="term__line">
+            <span class="term__prompt" aria-hidden="true">&gt;</span>
+            <input
+              class="term__input"
+              data-typing-input
+              type="text"
+              autocomplete="off"
+              autocapitalize="off"
+              autocorrect="off"
+              spellcheck="false"
+              placeholder="Hit Start, then type the snippet"
+              aria-label="Type the snippet here"
+            />
+          </label>
+
+          <div class="term__foot">
+            <p class="term__stats">
+              <span>wpm <b data-typing-wpm>0</b></span>
+              <span>acc <b data-typing-acc>100%</b></span>
+              <span>time <b data-typing-time>0.0s</b></span>
+              <span>rank <b data-typing-rank>&mdash;</b></span>
+            </p>
+            <button class="term__btn" type="button" data-typing-start>Start</button>
+          </div>
+
+          <p class="term__status" data-typing-status role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </main>
+
+    <script type="module">
+      import { initTyping } from './src/typing.js'
+      initTyping()
+    </script>
+  </body>
+</html>

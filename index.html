@@ -1,0 +1,831 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>David Kshetri — Student Portfolio</title>
+    <meta
+      name="description"
+      content="David Kshetri is a student in Lalitpur, Nepal, learning by building small projects on the web."
+    />
+    <meta name="theme-color" content="#FAF7F0" />
+    <meta name="author" content="David Kshetri" />
+    <link rel="canonical" href="https://david-kshetri-77dfr6.freebuff.site/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="David Kshetri" />
+    <meta property="og:title" content="David Kshetri — Student Portfolio" />
+    <meta
+      property="og:description"
+      content="A student in Lalitpur, Nepal, learning by building small projects on the web."
+    />
+    <meta property="og:url" content="https://david-kshetri-77dfr6.freebuff.site/" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="David Kshetri — Student Portfolio" />
+    <meta
+      name="twitter:description"
+      content="A student in Lalitpur, Nepal, learning by building small projects on the web."
+    />
+
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='88'%3E%F0%9F%A5%B9%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400&family=Inter:wght@400..600&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" src="/src/site.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <span class="site-rule" aria-hidden="true"></span>
+
+    <canvas class="trail" id="trail" aria-hidden="true"></canvas>
+    <div class="cat" id="cat" aria-hidden="true">
+      <img
+        src="/images/nyancat.png"
+        width="45"
+        height="30"
+        alt=""
+        onerror="this.onerror = null; this.src = '/images/nyan.svg'"
+      />
+      <span class="cat__eyes">
+        <span class="cat__heart"></span>
+        <span class="cat__heart"></span>
+      </span>
+    </div>
+
+    <header class="masthead">
+      <div class="wrap masthead__inner">
+        <a class="masthead__home" href="#top">
+          <span aria-hidden="true">🥹</span>
+          <span>David Kshetri</span>
+        </a>
+
+        <nav class="masthead__nav" aria-label="Sections">
+          <a href="#about">About</a>
+          <a href="#learning">What I’m learning</a>
+          <a href="#projects">Projects</a>
+          <a href="#certificates">Certificates</a>
+          <a href="#guestbook">Guestbook</a>
+        </nav>
+
+        <p class="masthead__place">Lalitpur, Nepal</p>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="wrap">
+          <p class="hero__kicker">Student portfolio — 2026</p>
+
+          <h1>
+            I’m David Kshetri, a student learning by building on the web.
+          </h1>
+
+          <p class="hero__lede">
+            I’m based in Lalitpur, Nepal. This site is where I collect small
+            projects, notes, certificates, and experiments while I figure out
+            what kind of builder I want to become.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--solid" href="#projects">View projects</a>
+            <a class="btn" href="#about">Read about me</a>
+          </div>
+
+          <p class="hero__now">
+            <span>Currently learning:</span> web design, JavaScript, AI tools,
+            and cybersecurity basics.
+          </p>
+        </div>
+      </section>
+
+      <section class="sling-nav" id="sling" aria-labelledby="sling-title">
+        <div class="wrap sling-nav__grid" data-sling>
+          <svg
+            class="sling-nav__art"
+            data-sling-art
+            viewBox="0 0 300 320"
+            aria-hidden="true"
+          >
+            <defs>
+              <linearGradient id="slingWood" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#eac496" />
+                <stop offset="0.45" stop-color="#d7a266" />
+                <stop offset="1" stop-color="#b07a41" />
+              </linearGradient>
+              <linearGradient id="slingWoodR" x1="1" y1="0" x2="0" y2="0">
+                <stop offset="0" stop-color="#eac496" />
+                <stop offset="0.45" stop-color="#d7a266" />
+                <stop offset="1" stop-color="#b07a41" />
+              </linearGradient>
+            </defs>
+
+            <ellipse cx="150" cy="304" rx="76" ry="11" fill="rgba(90, 62, 30, 0.13)" />
+
+            <g stroke="rgba(122, 78, 40, 0.55)" stroke-width="1.2">
+              <rect x="83" y="60" width="26" height="242" rx="11" fill="url(#slingWood)" />
+              <rect x="191" y="60" width="26" height="242" rx="11" fill="url(#slingWoodR)" />
+              <ellipse cx="96" cy="61" rx="11" ry="4.6" fill="#f0cfa2" />
+              <ellipse cx="204" cy="61" rx="11" ry="4.6" fill="#f0cfa2" />
+            </g>
+
+            <g
+              fill="rgba(122, 78, 40, 0.2)"
+              stroke="none"
+            >
+              <path d="M91 80 C 88 130, 95 190, 91 292" fill="none" stroke="rgba(122, 78, 40, 0.22)" stroke-width="1.2" />
+              <path d="M100 80 C 103 140, 98 200, 101 292" fill="none" stroke="rgba(122, 78, 40, 0.22)" stroke-width="1.2" />
+              <path d="M199 80 C 196 130, 203 190, 199 292" fill="none" stroke="rgba(122, 78, 40, 0.22)" stroke-width="1.2" />
+              <path d="M208 80 C 211 140, 206 200, 209 292" fill="none" stroke="rgba(122, 78, 40, 0.22)" stroke-width="1.2" />
+            </g>
+
+            <g fill="#4f9b48" stroke="rgba(46, 94, 42, 0.55)" stroke-width="1.2">
+              <rect x="81" y="76" width="30" height="10" rx="4" />
+              <rect x="81" y="90" width="30" height="10" rx="4" />
+              <rect x="81" y="104" width="30" height="10" rx="4" />
+              <rect x="189" y="76" width="30" height="10" rx="4" />
+              <rect x="189" y="90" width="30" height="10" rx="4" />
+              <rect x="189" y="104" width="30" height="10" rx="4" />
+            </g>
+            <g fill="rgba(150, 214, 141, 0.7)">
+              <rect x="84" y="78" width="22" height="1.8" />
+              <rect x="84" y="92" width="22" height="1.8" />
+              <rect x="84" y="106" width="22" height="1.8" />
+              <rect x="192" y="78" width="22" height="1.8" />
+              <rect x="192" y="92" width="22" height="1.8" />
+              <rect x="192" y="106" width="22" height="1.8" />
+            </g>
+
+            <path
+              data-sling-band
+              d="M96 64 L150 64 L204 64"
+              fill="none"
+              stroke="#6a4c93"
+              stroke-width="4.2"
+              stroke-linecap="round"
+            />
+            <circle
+              data-sling-ball
+              cx="150"
+              cy="64"
+              r="13"
+              fill="#17161a"
+              stroke="#573b7d"
+              stroke-width="1.8"
+            />
+          </svg>
+
+          <div class="sling-nav__panel">
+            <h2 id="sling-title">Slingshot</h2>
+            <p class="sling-nav__hint">
+              Pick a ball, then drag the band back and let go. The ball lands in
+              the wooden basket of that section, and the page follows it. A tap
+              only picks the ball.
+            </p>
+
+            <div class="sling-nav__balls" role="group" aria-label="Choose a section">
+              <button
+                class="sling-nav__ball"
+                type="button"
+                data-sling-target="#about"
+                data-color="#17161a"
+                aria-pressed="true"
+              >
+                <i style="--ball: #17161a" aria-hidden="true"></i> About me
+              </button>
+              <button
+                class="sling-nav__ball"
+                type="button"
+                data-sling-target="#learning"
+                data-color="#2b3f9e"
+                aria-pressed="false"
+              >
+                <i style="--ball: #2b3f9e" aria-hidden="true"></i> What I’m learning
+              </button>
+              <button
+                class="sling-nav__ball"
+                type="button"
+                data-sling-target="#projects"
+                data-color="#6a4c93"
+                aria-pressed="false"
+              >
+                <i style="--ball: #6a4c93" aria-hidden="true"></i> Projects
+              </button>
+              <button
+                class="sling-nav__ball"
+                type="button"
+                data-sling-target="#certificates"
+                data-color="#b07a41"
+                aria-pressed="false"
+              >
+                <i style="--ball: #b07a41" aria-hidden="true"></i> Certificates
+              </button>
+              <button
+                class="sling-nav__ball"
+                type="button"
+                data-sling-target="#guestbook"
+                data-color="#4f9b48"
+                aria-pressed="false"
+              >
+                <i style="--ball: #4f9b48" aria-hidden="true"></i> Guestbook
+              </button>
+            </div>
+
+            <p class="sling-nav__status" data-sling-status role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about" id="about" aria-labelledby="about-title">
+        <div class="wrap about__grid">
+          <div class="section__head">
+            <h2 id="about-title">About</h2>
+            <span class="sling-basket" data-sling-basket="about" aria-hidden="true">
+              <svg viewBox="0 0 48 42">
+                <ellipse cx="24" cy="39" rx="14" ry="3" fill="rgba(90, 62, 30, 0.12)" />
+                <path d="M9 17 H39 L35.5 35 Q24 40 12.5 35 Z" fill="#d7a266" stroke="#a9723c" stroke-width="1.6" stroke-linejoin="round" />
+                <path d="M12 22 H36 M13 28 H35 M14.5 33 H33.5" stroke="rgba(122, 78, 40, 0.35)" stroke-width="1.4" stroke-linecap="round" />
+                <rect x="6" y="12" width="36" height="7" rx="3.5" fill="#e2b47f" stroke="#a9723c" stroke-width="1.6" />
+                <circle class="sling-basket__ball" cx="24" cy="10" r="7" fill="#17161a" />
+              </svg>
+            </span>
+            <button class="sling-back" type="button" data-sling-back hidden>
+              ↑ Back to slingshot
+            </button>
+          </div>
+
+          <div class="prose">
+            <p>
+              I’m David Kshetri, a student in Lalitpur, Nepal. Most of my days go
+              between school and whatever I’ve decided to teach myself that
+              month — usually something on a screen, usually starting from
+              nothing.
+            </p>
+            <p>
+              I keep this page because I think better on paper. The notes are
+              short, they aren’t finished, and they’re mostly for me. If a
+              sentence is useful to you, take it.
+            </p>
+            <p>
+              I’m not certain yet what I want to do. I’d rather say that plainly
+              than pretend otherwise. What I do know is that I like making things
+              with care, and I’d like to keep doing that until it turns into
+              something.
+            </p>
+            <p class="signature">— David, December 2026</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="learning" aria-labelledby="learning-title">
+        <div class="wrap">
+          <div class="section__head">
+            <h2 id="learning-title">What I’m learning</h2>
+            <span class="sling-basket" data-sling-basket="learning" aria-hidden="true">
+              <svg viewBox="0 0 48 42">
+                <ellipse cx="24" cy="39" rx="14" ry="3" fill="rgba(90, 62, 30, 0.12)" />
+                <path d="M9 17 H39 L35.5 35 Q24 40 12.5 35 Z" fill="#d7a266" stroke="#a9723c" stroke-width="1.6" stroke-linejoin="round" />
+                <path d="M12 22 H36 M13 28 H35 M14.5 33 H33.5" stroke="rgba(122, 78, 40, 0.35)" stroke-width="1.4" stroke-linecap="round" />
+                <rect x="6" y="12" width="36" height="7" rx="3.5" fill="#e2b47f" stroke="#a9723c" stroke-width="1.6" />
+                <circle class="sling-basket__ball" cx="24" cy="10" r="7" fill="#2b3f9e" />
+              </svg>
+            </span>
+            <button class="sling-back" type="button" data-sling-back hidden>
+              ↑ Back to slingshot
+            </button>
+            <p class="section__intro">
+              Six things I keep coming back to. I’m not good at all of them yet.
+            </p>
+          </div>
+
+          <ul class="learning">
+            <li>
+              <h3>Web design</h3>
+              <p>
+                I’m learning to build pages that are calm to read, quick to
+                load, and easy to use on a small phone.
+              </p>
+            </li>
+            <li>
+              <h3>JavaScript</h3>
+              <p>
+                I can make things move and respond now. I’m still learning why
+                one way of writing it is clearer than another.
+              </p>
+            </li>
+            <li>
+              <h3>AI tools</h3>
+              <p>
+                I use AI to learn faster, but I’m practising checking its
+                answers instead of trusting them.
+              </p>
+            </li>
+            <li>
+              <h3>Cybersecurity basics</h3>
+              <p>
+                Mostly how attacks are spotted: strange links, weak passwords,
+                and small details that don’t fit.
+              </p>
+            </li>
+            <li>
+              <h3>Typing practice</h3>
+              <p>
+                A small daily habit. It makes writing code less frustrating and
+                my hands less of a bottleneck.
+              </p>
+            </li>
+            <li>
+              <h3>Writing</h3>
+              <p>
+                Short notes about what I made and what went wrong. Writing it
+                down is how I find out what I actually understood.
+              </p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="projects" aria-labelledby="projects-title">
+        <div class="wrap">
+          <div class="section__head">
+            <h2 id="projects-title">Projects</h2>
+            <span class="sling-basket" data-sling-basket="projects" aria-hidden="true">
+              <svg viewBox="0 0 48 42">
+                <ellipse cx="24" cy="39" rx="14" ry="3" fill="rgba(90, 62, 30, 0.12)" />
+                <path d="M9 17 H39 L35.5 35 Q24 40 12.5 35 Z" fill="#d7a266" stroke="#a9723c" stroke-width="1.6" stroke-linejoin="round" />
+                <path d="M12 22 H36 M13 28 H35 M14.5 33 H33.5" stroke="rgba(122, 78, 40, 0.35)" stroke-width="1.4" stroke-linecap="round" />
+                <rect x="6" y="12" width="36" height="7" rx="3.5" fill="#e2b47f" stroke="#a9723c" stroke-width="1.6" />
+                <circle class="sling-basket__ball" cx="24" cy="10" r="7" fill="#6a4c93" />
+              </svg>
+            </span>
+            <button class="sling-back" type="button" data-sling-back hidden>
+              ↑ Back to slingshot
+            </button>
+            <p class="section__intro">
+              Four small things I made while learning. They’re meant to be tried,
+              not just looked at.
+            </p>
+          </div>
+
+          <div class="projects">
+            <article class="project">
+              <p class="project__index">01</p>
+              <h3>Developer Typing Test</h3>
+              <p>
+                A typing test built around real code. You type a snippet and get
+                your speed and accuracy back.
+              </p>
+              <div class="project__foot">
+                <p class="project__learned">
+                  <span>What I learned:</span> handling input carefully, and
+                  keeping an interface out of the way.
+                </p>
+                <a class="project__link" href="typing.html">
+                  Open the typing test <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="project">
+              <p class="project__index">02</p>
+              <h3>Cyber Security Sweep</h3>
+              <p>
+                A short game about spotting the malicious address in a list
+                before the clock runs out.
+              </p>
+              <div class="project__foot">
+                <p class="project__learned">
+                  <span>What I learned:</span> security is often patience and
+                  pattern recognition, not just tools.
+                </p>
+                <a class="project__link" href="cyber.html">
+                  Play Cyber Sweep <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="project">
+              <p class="project__index">03</p>
+              <h3>Prompt Injection Game</h3>
+              <p>
+                A small challenge about getting past a prompt filter, then
+                thinking about how you would stop someone doing the same.
+              </p>
+              <div class="project__foot">
+                <p class="project__learned">
+                  <span>What I learned:</span> how AI instructions can be bent,
+                  and why that matters for anything I build.
+                </p>
+                <a class="project__link" href="prompt.html">
+                  Play Prompt Injector <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="project">
+              <p class="project__index">04</p>
+              <h3>This portfolio</h3>
+              <p>
+                The page you’re on: a place to keep my work, notes, and
+                certificates in one simple site.
+              </p>
+              <div class="project__foot">
+                <p class="project__learned">
+                  <span>What I learned:</span> how much of design is deciding
+                  what to leave out.
+                </p>
+                <a class="project__link" href="#top">
+                  Back to the top <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="certificates" aria-labelledby="certificates-title">
+        <span class="anchor-alias" id="vault" aria-hidden="true"></span>
+        <span class="anchor-alias" id="certificate-vault" aria-hidden="true"></span>
+
+        <div class="wrap">
+          <div class="section__head">
+            <h2 id="certificates-title">Certificates</h2>
+            <span class="sling-basket" data-sling-basket="certificates" aria-hidden="true">
+              <svg viewBox="0 0 48 42">
+                <ellipse cx="24" cy="39" rx="14" ry="3" fill="rgba(90, 62, 30, 0.12)" />
+                <path d="M9 17 H39 L35.5 35 Q24 40 12.5 35 Z" fill="#d7a266" stroke="#a9723c" stroke-width="1.6" stroke-linejoin="round" />
+                <path d="M12 22 H36 M13 28 H35 M14.5 33 H33.5" stroke="rgba(122, 78, 40, 0.35)" stroke-width="1.4" stroke-linecap="round" />
+                <rect x="6" y="12" width="36" height="7" rx="3.5" fill="#e2b47f" stroke="#a9723c" stroke-width="1.6" />
+                <circle class="sling-basket__ball" cx="24" cy="10" r="7" fill="#b07a41" />
+              </svg>
+            </span>
+            <button class="sling-back" type="button" data-sling-back hidden>
+              ↑ Back to slingshot
+            </button>
+            <p class="section__intro">
+              Small records of courses and simulations I’ve completed while
+              learning.
+            </p>
+          </div>
+
+          <ul class="certificates">
+            <li class="certificate">
+              <figure class="certificate__shot">
+                <img
+                  src="/images/cert-microsoft.webp"
+                  width="571"
+                  height="702"
+                  alt="Microsoft Learn transcript: one module completed and the module assessment passed on 6 December 2026."
+                  loading="lazy"
+                  decoding="async"
+                />
+              </figure>
+              <div class="certificate__body">
+                <h3>Fundamentals of Generative AI</h3>
+                <p class="certificate__meta">Microsoft Learn · 6 December 2026</p>
+                <p class="certificate__learned">
+                  Prompting, AI concepts, and responsible use.
+                </p>
+                <a
+                  class="certificate__link"
+                  href="/images/cert-microsoft.webp"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View certificate <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </li>
+
+            <li class="certificate">
+              <figure class="certificate__shot">
+                <img
+                  src="/images/cert-deloitte.webp"
+                  width="683"
+                  height="404"
+                  alt="Deloitte certificate of completion for David Kshetri, Cyber Job Simulation, dated 6 December 2026."
+                  loading="lazy"
+                  decoding="async"
+                />
+              </figure>
+              <div class="certificate__body">
+                <h3>Cyber Job Simulation</h3>
+                <p class="certificate__meta">Deloitte · Forage · 6 December 2026</p>
+                <p class="certificate__learned">
+                  Spotting threats, thinking through risk, and reviewing
+                  evidence.
+                </p>
+                <a
+                  class="certificate__link"
+                  href="/images/cert-deloitte.webp"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View certificate <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </li>
+
+            <li class="certificate">
+              <figure class="certificate__shot">
+                <img
+                  src="/images/cert-claude.webp"
+                  width="975"
+                  height="663"
+                  alt="Claude Academy course completion badge: Claude Code in Action, issued 6 December 2026."
+                  loading="lazy"
+                  decoding="async"
+                />
+              </figure>
+              <div class="certificate__body">
+                <h3>Claude Code in Action</h3>
+                <p class="certificate__meta">Claude Academy · 6 December 2026</p>
+                <p class="certificate__learned">
+                  Working with an AI pair on real code, from the terminal.
+                </p>
+                <a
+                  class="certificate__link"
+                  href="/images/cert-claude.webp"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View certificate <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </li>
+
+            <li class="certificate">
+              <figure class="certificate__shot">
+                <img
+                  src="/images/cert-google.webp"
+                  width="561"
+                  height="509"
+                  alt="Google Cloud completion badge: Introduction to Generative AI, awarded to David Kshetri on 6 December 2026."
+                  loading="lazy"
+                  decoding="async"
+                />
+              </figure>
+              <div class="certificate__body">
+                <h3>Introduction to Generative AI</h3>
+                <p class="certificate__meta">Google Cloud · 6 December 2026</p>
+                <p class="certificate__learned">
+                  How generative models work and where they fit in the cloud.
+                </p>
+                <a
+                  class="certificate__link"
+                  href="/images/cert-google.webp"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View certificate <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="focus" aria-labelledby="focus-title">
+        <div class="wrap">
+          <div class="section__head">
+            <h2 id="focus-title">Current focus</h2>
+            <p class="focus__statement">
+              Right now I’m focusing on finishing more small projects instead of
+              only starting new ones.
+            </p>
+          </div>
+
+          <ul class="focus__list">
+            <li>improving my JavaScript basics</li>
+            <li>making my websites faster</li>
+            <li>learning how security problems are spotted</li>
+          </ul>
+
+          <p class="focus__note">
+            That’s the whole plan for now. I’ll update this page as it changes.
+          </p>
+        </div>
+      </section>
+
+      <section class="section guestbook" id="guestbook" aria-labelledby="guestbook-title">
+        <span class="anchor-alias" id="signal-wall" aria-hidden="true"></span>
+        <span class="anchor-alias" id="reviews" aria-hidden="true"></span>
+
+        <div class="wrap">
+          <div class="section__head">
+            <h2 id="guestbook-title">Guestbook</h2>
+            <span class="sling-basket" data-sling-basket="guestbook" aria-hidden="true">
+              <svg viewBox="0 0 48 42">
+                <ellipse cx="24" cy="39" rx="14" ry="3" fill="rgba(90, 62, 30, 0.12)" />
+                <path d="M9 17 H39 L35.5 35 Q24 40 12.5 35 Z" fill="#d7a266" stroke="#a9723c" stroke-width="1.6" stroke-linejoin="round" />
+                <path d="M12 22 H36 M13 28 H35 M14.5 33 H33.5" stroke="rgba(122, 78, 40, 0.35)" stroke-width="1.4" stroke-linecap="round" />
+                <rect x="6" y="12" width="36" height="7" rx="3.5" fill="#e2b47f" stroke="#a9723c" stroke-width="1.6" />
+                <circle class="sling-basket__ball" cx="24" cy="10" r="7" fill="#4f9b48" />
+              </svg>
+            </span>
+            <button class="sling-back" type="button" data-sling-back hidden>
+              ↑ Back to slingshot
+            </button>
+            <p class="section__intro">
+              A few notes from people who stopped by. Sign in if you’d like to
+              leave one.
+            </p>
+          </div>
+
+          <div class="guest__account" data-review-account>
+            <p data-review-account-text>
+              Sign in with your email to leave a note.
+            </p>
+            <a href="login.html" data-auth-link>Sign in</a>
+            <button type="button" data-sign-out hidden>Sign out</button>
+          </div>
+
+          <p class="guest__count" data-review-count>Reading the guestbook…</p>
+          <ul class="notes" data-review-list></ul>
+
+          <form class="guest-form" data-review-form novalidate hidden>
+            <h3>Leave a note</h3>
+
+            <label class="field">
+              <span class="field__label">Your name</span>
+              <input
+                class="field__input"
+                type="text"
+                name="name"
+                required
+                maxlength="40"
+                autocomplete="name"
+                placeholder="Who is writing?"
+              />
+            </label>
+
+            <label class="field">
+              <span class="field__label">Your note</span>
+              <textarea
+                class="field__input field__input--area"
+                name="message"
+                rows="4"
+                required
+                maxlength="220"
+                placeholder="A note, a thought, or encouragement — under 220 characters."
+              ></textarea>
+            </label>
+
+            <div class="guest-form__foot">
+              <button class="btn btn--solid" type="submit">Send note</button>
+              <p class="guest-form__status" data-review-status role="status" aria-live="polite"></p>
+            </div>
+
+            <input
+              class="trap"
+              type="text"
+              name="company"
+              tabindex="-1"
+              autocomplete="off"
+              aria-hidden="true"
+            />
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-foot" id="contact">
+      <div class="wrap">
+        <div class="site-foot__grid">
+          <div class="site-foot__brand">
+            <p class="site-foot__name">David Kshetri</p>
+            <p>Student portfolio<br />Lalitpur, Nepal</p>
+            <a class="site-foot__mail" href="mailto:helloitsdavid12@gmail.com"
+              >helloitsdavid12@gmail.com</a
+            >
+          </div>
+
+          <nav class="site-foot__col" aria-label="Pages">
+            <p class="site-foot__label">Pages</p>
+            <a href="#about">About</a>
+            <a href="#learning">What I’m learning</a>
+            <a href="#projects">Projects</a>
+            <a href="#certificates">Certificates</a>
+            <a href="#guestbook">Guestbook</a>
+          </nav>
+
+          <nav class="site-foot__col" aria-label="Things to try">
+            <p class="site-foot__label">Things to try</p>
+            <a href="typing.html">Typing test</a>
+            <a href="cyber.html">Cyber Sweep</a>
+            <a href="prompt.html">Prompt Injector</a>
+          </nav>
+
+          <div class="site-foot__col">
+            <p class="site-foot__label">Elsewhere</p>
+
+            <a
+              class="site-foot__social"
+              href="https://www.linkedin.com/in/david-kshetri-76a09b353/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img src="/images/social/linkedin.svg" width="18" height="18" alt="LinkedIn" loading="lazy" decoding="async" />
+              <span>David Kshetri</span>
+            </a>
+
+            <a
+              class="site-foot__social"
+              href="https://www.instagram.com/diablo_deamonlord20/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img src="/images/social/instagram.svg" width="18" height="18" alt="Instagram" loading="lazy" decoding="async" />
+              <span>diablo_deamonlord20</span>
+            </a>
+
+            <a
+              class="site-foot__social"
+              href="https://wa.me/9779740739920"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img src="/images/social/whatsapp.svg" width="18" height="18" alt="WhatsApp" loading="lazy" decoding="async" />
+              <span>+977 9740739920</span>
+            </a>
+
+            <a
+              class="site-foot__social"
+              href="https://www.facebook.com/invicta.gaming.14/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img src="/images/social/facebook.svg" width="18" height="18" alt="Facebook" loading="lazy" decoding="async" />
+              <span>invicta.gaming.14</span>
+            </a>
+
+            <a
+              class="site-foot__social"
+              href="https://www.roblox.com/users/profile?username=diablo_deamonlord"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img src="/images/social/roblox.svg" width="18" height="18" alt="Roblox" loading="lazy" decoding="async" />
+              <span>diablo_deamonlord</span>
+            </a>
+
+            <a
+              class="site-foot__social"
+              href="https://github.com/david-kshetri"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img src="/images/social/github.svg" width="18" height="18" alt="GitHub" loading="lazy" decoding="async" />
+              <span>david-kshetri</span>
+            </a>
+
+            <p class="site-foot__social">
+              <img src="/images/social/discord.svg" width="18" height="18" alt="Discord" loading="lazy" decoding="async" />
+              <span>diablo_deamonlord2</span>
+            </p>
+
+            <a
+              class="site-foot__social"
+              href="https://steamcommunity.com/profiles/76561198706895763/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img src="/images/social/steam.svg" width="18" height="18" alt="Steam" loading="lazy" decoding="async" />
+              <span>ionfwy</span>
+            </a>
+
+            <a
+              class="site-foot__social"
+              href="https://www.twitch.tv/diablo_deamonlord1"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img src="/images/social/twitch.svg" width="18" height="18" alt="Twitch" loading="lazy" decoding="async" />
+              <span>diablo_deamonlord1</span>
+            </a>
+
+            <a
+              class="site-foot__social"
+              href="https://open.spotify.com/user/31igg424qg33oxrxf6beffcu6ste"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img src="/images/social/spotify.svg" width="18" height="18" alt="Spotify" loading="lazy" decoding="async" />
+              <span>31igg424qg33oxrxf6beffcu6ste</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="site-foot__base">
+          <p>© 2026 David Kshetri. Made slowly, by hand.</p>
+          <p>Set in Fraunces and Inter.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

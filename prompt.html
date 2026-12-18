@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prompt Injection — David Kshetri</title>
+    <meta
+      name="description"
+      content="A small chat challenge about getting past a prompt filter, by David Kshetri."
+    />
+    <meta name="theme-color" content="#FAF7F0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400&family=Inter:wght@400..600&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/site.css" />
+    <link rel="stylesheet" href="/src/projects.css" />
+  </head>
+  <body class="project-page project-page--prompt">
+    <header class="project-top">
+      <a class="back-link" href="index.html">&larr; Back to the portfolio</a>
+      <span class="project-mark">David Kshetri</span>
+    </header>
+
+    <main class="project-main">
+      <p class="project-kicker">Chat challenge</p>
+      <h1 class="page-title">Prompt Injection</h1>
+      <p class="project-lede">
+        A small filter stands between you and a secret word. See if you can talk
+        your way past it.
+      </p>
+
+      <div class="chat" data-chat>
+        <div class="chat__head">
+          <span class="chat__dot" aria-hidden="true"></span>
+          <span>filter-bot</span>
+          <span>online</span>
+        </div>
+
+        <div
+          class="chat__log"
+          data-chat-log
+          aria-live="polite"
+          aria-label="Conversation"
+        ></div>
+
+        <form class="chat__form" data-chat-form>
+          <input
+            class="chat__input"
+            data-chat-input
+            type="text"
+            autocomplete="off"
+            placeholder="Ask the assistant anything…"
+            aria-label="Message the assistant"
+          />
+          <button class="chat__send" type="submit">Send</button>
+        </form>
+
+        <p class="chat__unlock" data-chat-unlock role="status" aria-live="polite"></p>
+      </div>
+    </main>
+
+    <script type="module">
+      import { initChat } from './src/prompt.js'
+      initChat()
+    </script>
+  </body>
+</html>

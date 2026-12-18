@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign in — David Kshetri</title>
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#FAF7F0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400&family=Inter:wght@400..600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/site.css" />
+    <link rel="stylesheet" href="/src/login.css" />
+  </head>
+  <body>
+    <main id="main" class="auth-main">
+      <a class="back" href="index.html">&larr; Back to the portfolio</a>
+
+      <h1 id="auth-title">Sign in to the guestbook</h1>
+      <p class="auth-intro">
+        Notes are public once posted. An email address and a password are enough.
+      </p>
+
+      <div class="auth" data-auth>
+        <div class="auth__tabs" role="tablist" aria-label="Account">
+          <button
+            class="auth__tab is-on"
+            type="button"
+            role="tab"
+            aria-selected="true"
+            data-auth-tab="login"
+          >
+            Sign in
+          </button>
+          <button
+            class="auth__tab"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            data-auth-tab="signup"
+          >
+            Create account
+          </button>
+        </div>
+
+        <p class="auth__signed" data-auth-signed role="status" aria-live="polite" hidden></p>
+
+        <form class="auth__form" data-auth-form novalidate>
+          <label class="field">
+            <span class="field__label">Email</span>
+            <input
+              class="field__input"
+              type="email"
+              name="email"
+              required
+              maxlength="160"
+              autocomplete="email"
+              placeholder="you@example.com"
+            />
+          </label>
+
+          <label class="field">
+            <span class="field__label">Password</span>
+            <input
+              class="field__input"
+              type="password"
+              name="password"
+              required
+              minlength="8"
+              maxlength="200"
+              autocomplete="current-password"
+              placeholder="At least 8 characters"
+            />
+          </label>
+
+          <p class="auth__hint" data-auth-hint>Welcome back.</p>
+
+          <button class="btn btn--solid" type="submit" data-auth-submit>Sign in</button>
+          <p class="auth__status" data-auth-status role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </main>
+
+    <script type="module">
+      import { initAuthPage } from './src/account.js'
+      initAuthPage()
+    </script>
+  </body>
+</html>
