@@ -1,0 +1,169 @@
+/* ------------------------------------------------------------------ */
+/* slingshot navigation — pick a ball, aim, land in a section          */
+/* ------------------------------------------------------------------ */
+
+.sling-nav {
+  padding-block: clamp(2.25rem, 5vw, 3.5rem);
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 4.5rem;
+}
+
+.sling-nav__grid {
+  display: grid;
+  grid-template-columns: minmax(140px, 210px) minmax(0, 1fr);
+  gap: clamp(1.25rem, 4vw, 3rem);
+  align-items: center;
+}
+
+.sling-nav__art {
+  display: block;
+  width: 100%;
+  max-width: 196px;
+  height: auto;
+  margin-inline: auto;
+  touch-action: none;
+  cursor: grab;
+}
+
+.sling-nav__art:active {
+  cursor: grabbing;
+}
+
+.sling-nav h2 {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  line-height: 1.15;
+}
+
+.sling-nav h2::after {
+  content: "";
+  display: block;
+  width: 2.25rem;
+  height: 3px;
+  margin-top: 0.8rem;
+  border-radius: 2px;
+  background: linear-gradient(90deg, #a9723c, var(--accent-light));
+}
+
+.sling-nav__hint {
+  max-width: 46ch;
+  margin-top: 0.85rem;
+  font-size: 0.96rem;
+  color: var(--muted);
+}
+
+.sling-nav__balls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1.25rem;
+}
+
+.sling-nav__ball {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.45rem 0.85rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition:
+    border-color 0.15s ease,
+    background-color 0.15s ease,
+    color 0.15s ease;
+}
+
+.sling-nav__ball i {
+  width: 0.62rem;
+  height: 0.62rem;
+  border-radius: 50%;
+  background: var(--ball);
+}
+
+.sling-nav__ball:hover,
+.sling-nav__ball.is-chosen {
+  border-color: var(--accent-light);
+  background: #f4eefa;
+  color: #573b7d;
+}
+
+.sling-nav__status {
+  min-height: 1.3em;
+  margin-top: 1rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+@media (max-width: 700px) {
+  .sling-nav__grid {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .sling-nav__art {
+    max-width: 176px;
+  }
+}
+
+/* the basket that waits in each section */
+
+.sling-basket {
+  display: block;
+  width: 52px;
+  margin-top: 1.1rem;
+}
+
+.sling-basket svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.sling-basket__ball {
+  opacity: 0;
+  transform: scale(0.45);
+  transform-origin: 24px 10px;
+  transform-box: view-box;
+  transition:
+    opacity 0.2s ease,
+    transform 0.38s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.sling-basket.is-landed .sling-basket__ball {
+  opacity: 1;
+  transform: scale(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sling-basket__ball {
+    transition: none;
+  }
+}
+
+.sling-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin-top: 0.9rem;
+  padding: 0.35rem 0.8rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font: inherit;
+  font-size: 0.85rem;
+  color: #573b7d;
+  cursor: pointer;
+  transition:
+    border-color 0.15s ease,
+    background-color 0.15s ease;
+}
+
+.sling-back[hidden] {
+  display: none;
+}
+
+.sling-back:hover {
+  border-color: var(--accent-light);
+  background: #f4eefa;
+}
